@@ -1,0 +1,16 @@
+Feature,Importance
+numerical__tenure,0.16035858253770158
+numerical__TotalCharges,0.13543778640165008
+numerical__MonthlyCharges,0.09631947752349504
+categorical__Contract_Month-to-month,0.026579648137943775
+categorical__Contract_Two year,0.02137193952841549
+categorical__StreamingMovies_Yes,0.02018736769111448
+categorical__PaymentMethod_Electronic check,0.01816342434809153
+numerical__SeniorCitizen,0.017624330441851778
+categorical__gender_Male,0.01731628728370028
+categorical__TechSupport_Yes,0.01702366724131354
+categorical__MultipleLines_No,0.017020187829275793
+categorical__PaperlessBilling_Yes,0.01619626465797436
+categorical__PaymentMethod_Bank transfer (automatic),0.015610634551861733
+categorical__TechSupport_No,0.015380916986289399
+categorical__OnlineSecurity_No internet service,0.015219972956972144
